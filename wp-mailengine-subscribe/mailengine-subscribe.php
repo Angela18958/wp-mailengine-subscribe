@@ -4,7 +4,7 @@
  * Plugin URI: https://bookmyad.co.za
  * Description: Newsletter subscription form connected to your MailEngine email marketing platform.
  * Version: 1.0.0
- * Author: Earl Mhlanga
+ * Author: Lebogang Matsobe
  * License: GPL-2.0-or-later
  */
 
