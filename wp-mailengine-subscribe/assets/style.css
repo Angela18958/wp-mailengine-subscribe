@@ -1,0 +1,91 @@
+/* MailEngine Subscribe - minimal styles, inherits theme typography */
+.me-subscribe-form-wrap {
+    max-width: 500px;
+    margin: 1.5em 0;
+}
+
+.me-subscribe-form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6em;
+}
+
+.me-subscribe-form .me-field {
+    display: flex;
+}
+
+.me-subscribe-form .me-input {
+    width: 100%;
+    padding: 0.6em 0.8em;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: inherit;
+    font-family: inherit;
+    line-height: 1.5;
+    background: #fff;
+    color: inherit;
+    transition: border-color 0.2s;
+}
+
+.me-subscribe-form .me-input:focus {
+    border-color: currentColor;
+    outline: none;
+    box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.1);
+}
+
+.me-subscribe-form .me-submit-btn {
+    padding: 0.6em 1.5em;
+    border: none;
+    border-radius: 4px;
+    font-size: inherit;
+    font-family: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    background: var(--me-btn-bg, #2563eb);
+    color: var(--me-btn-color, #fff);
+    transition: opacity 0.2s;
+}
+
+.me-subscribe-form .me-submit-btn:hover {
+    opacity: 0.85;
+}
+
+.me-subscribe-form .me-submit-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.me-subscribe-form .me-message {
+    padding: 0.6em 0.8em;
+    border-radius: 4px;
+    font-size: 0.9em;
+    margin-top: 0.3em;
+}
+
+.me-subscribe-form .me-message.me-success {
+    background: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.me-subscribe-form .me-message.me-error {
+    background: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+/* Responsive: inline layout on wider screens */
+@media (min-width: 600px) {
+    .me-subscribe-form.me-inline {
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: flex-start;
+    }
+    .me-subscribe-form.me-inline .me-field {
+        flex: 1 1 auto;
+        min-width: 120px;
+    }
+    .me-subscribe-form.me-inline .me-field:last-of-type {
+        flex: 0 0 auto;
+    }
+}
